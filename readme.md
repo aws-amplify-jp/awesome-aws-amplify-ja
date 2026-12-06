@@ -19,6 +19,7 @@ PRにて受け付けています。[ガイドライン](https://github.com/aws-a
 - [Amplify Japan User Group](https://discord.gg/2wVQ2D53Na)
 
 ## Advent Calendar
+- [AWS AmplifyとAWS×フロントエンド #AWSAmplifyJP Advent Calendar 2026](https://qiita.com/advent-calendar/2026/amplify)
 - [AWS AmplifyとAWS×フロントエンド #AWSAmplifyJP Advent Calendar 2025](https://qiita.com/advent-calendar/2025/amplify)
 - [AWS AmplifyとAWS×フロントエンド #AWSAmplifyJP Advent Calendar 2024](https://qiita.com/advent-calendar/2024/amplify)
 - [AWS AmplifyとAWS×フロントエンド #AWSAmplifyJP Advent Calendar 2023](https://qiita.com/advent-calendar/2023/amplify)
