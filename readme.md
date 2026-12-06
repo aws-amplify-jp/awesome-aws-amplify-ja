@@ -27,6 +27,27 @@ PRにて受け付けています。[ガイドライン](https://github.com/aws-a
 - [AWS AmplifyとAWS×フロントエンド #AWSAmplifyJP Advent Calendar 2021](https://qiita.com/advent-calendar/2021/amplify)
 - [AWS AmplifyとAWS×フロントエンド #AWSAmplifyJP Advent Calendar 2020](https://qiita.com/advent-calendar/2020/amplify)
 
+## Amplify Gen 3
+2026年11月30日に発表された新しい AWS Amplify です。ホスティング、PostgreSQL、認証、Data API が1つのサービスにまとまり、Gen 2 とは仕組みが大きく異なります。
+
+### 公式情報
+- [Reintroducing AWS Amplify for web apps that go live in under a minute（AWS What's New・英語）](https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/)
+- [What is AWS Amplify（About Amazon・英語）](https://www.aboutamazon.com/news/aws/what-is-aws-amplify)
+- [AWS Amplify (Amplify Gen 3) 開発者ガイド（公式ドキュメント・英語）](https://docs.aws.amazon.com/amplify/latest/userguide/welcome.html)
+
+### 記事
+- [AWS Amplify Gen 3 を試してみた！ Next.js + Postgres + サインインを CLI だけでデプロイする](https://zenn.dev/aws_japan/articles/aws-amplify-gen3-fullstack-first-try)
+- [【AWS】図解 新しいAmplifyは何が変わったのか 仕組み・ユーザー管理・エージェント対応から整理する【Amplify Gen 3】](https://qiita.com/Nana_777/items/2086674f35546f313153)
+- [新しいAWS Amplify(Amplify Gen 3)を試してみた](https://dev.classmethod.jp/articles/aws-amplify-gen3-getting-started/)
+- [[レポート] もはや独立したPaaS?生まれ変わったAWS Amplifyの仕組みをデモとホワイトボードで学ぶChalk Talkに参加してきました #AWSreInvent](https://dev.classmethod.jp/articles/2026-12-03-reinvent-dvt343-new-amplify/)
+- [【re:Invent 2026】新発表のAWS Amplify(Gen3)について調べてみた](https://engineers.fenrir-inc.com/entry/2026/12/03/031904)
+- [Amplify Gen 3はGen 2の改良ではない](https://blog.reinforce-lab.com/posts/amplify-gen3/)
+- [Amplify Gen 3 を触ってみたら、デプロイもサービス連携も爆速だった](https://zenn.dev/sdb_blog/articles/amplify-gen3-flappy-kiro)
+- [新しい Amplify（Gen 3）と Bedrock で、社内ナレッジ検索を構築する](https://techblog.beex-inc.com/entry/2026/12/05/171914)
+- [新しい Amplify は Streaming Response 可能なのか？](https://zenn.dev/ototrip/articles/tech-new-amplify-1)
+- [Amplify Gen 3のホスティングの仕組みと確かめ方：アダプター・ルートの評価順・エミュレーター](https://zenn.dev/genda_jp/articles/eac0d53ac1a681)
+- [Amplify Gen 3の公開当日に出したPRのアプローチ：実アプリとAWSで裏付ける修正と回帰の確認](https://zenn.dev/genda_jp/articles/f0f045efdc3557)
+
 ## Amplify Gen 2
 - [AWS Amplify の次世代フルスタック開発体験の紹介](https://aws.amazon.com/jp/blogs/news/introducing-amplify-gen2)
 - [フルスタック TypeScript : AWS Amplify を再び紹介](https://aws.amazon.com/jp/blogs/news/amplify-gen2-ga)
