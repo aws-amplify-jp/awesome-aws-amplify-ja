@@ -34,6 +34,7 @@ PRにて受け付けています。[ガイドライン](https://github.com/aws-a
 ### Gen 1 から Gen 2 への移行
 - [Migrate from Gen 1 to Gen 2（公式ドキュメント・英語）](https://docs.amplify.aws/react/start/migrate-to-gen2/)
 - [Amplify Gen 1 is in Maintenance Mode（公式アナウンス・英語）](https://github.com/aws-amplify/amplify-cli/issues/14881)
+- [AWS Amplify Gen2への道標：Gen1からの“考え方シフト”でAWS連携型の現代的フロントエンドCI/CD基盤へ](https://zenn.dev/genda_jp/articles/204010be4f34be)
 
 ## Amplifyとは
 - [スタートアップが AWS Amplify を使うべき3つの理由](https://aws.amazon.com/jp/blogs/startup/techblog-3reasons-amplify/)
@@ -41,6 +42,8 @@ PRにて受け付けています。[ガイドライン](https://github.com/aws-a
 - [フロントエンドエンジニアのためのAWSアーキテクチャ](https://speakerdeck.com/tmizuma/hurontoentoensiniafalsetamefalseawsakitekutiya)
 - [AmplifyとAppSyncでモダンでイケてるWebサービスを爆速で立ち上げようぜ](https://dev.classmethod.jp/articles/amplify-appsync-bakusoku-devio2020/)
 - [AWS Amplify で始める、サクッとアプリ開発](https://aws.amazon.com/jp/builders-flash/202103/amplify-app-development/)
+- [AWS App Studio、Amplify Gen1、Amplify Gen2の違いまとめ](https://zenn.dev/genda_jp/articles/c2c3ccf9fdd0cf)
+- [AWS Amplify 進化年表【2017〜2025】](https://zenn.dev/genda_jp/articles/30859fbf17c62a)
 
 ## 公式ワークショップ
 - [AWS で React アプリケーションを構築する](https://aws.amazon.com/jp/getting-started/hands-on/build-react-app-amplify-graphql/)
@@ -115,6 +118,7 @@ PRにて受け付けています。[ガイドライン](https://github.com/aws-a
 ### Amplify Studio
 - [AWS Amplify Studio – 最小限のプログラミングでFigmaからフルスタックのReactアプリを実現](https://aws.amazon.com/jp/blogs/news/aws-amplify-studio-figma-to-fullstack-react-app-with-minimal-programming/)
 - [アプリを爆速で開発 ! AWS Amplify Studio で出来ること](https://aws.amazon.com/jp/builders-flash/202203/amplify-studio-flash-development/)
+- [AWS Amplify x Amplify Studio x Figma で開発効率UP](https://zenn.dev/ikenyal/articles/8ee91e57975a5f)
 
 ### Amplify Geo
 - [Amplify GeoとVue.jsを組み合わせてマップアプリケーションを構築してみた](https://qiita.com/dayjournal/items/2aa8a29adc208739c375)
