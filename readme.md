@@ -43,6 +43,9 @@ PRにて受け付けています。[ガイドライン](https://github.com/aws-a
 - [Amplify Gen 3はGen 2の改良ではない](https://blog.reinforce-lab.com/posts/amplify-gen3/)
 - [Amplify Gen 3 を触ってみたら、デプロイもサービス連携も爆速だった](https://zenn.dev/sdb_blog/articles/amplify-gen3-flappy-kiro)
 - [新しい Amplify（Gen 3）と Bedrock で、社内ナレッジ検索を構築する](https://techblog.beex-inc.com/entry/2026/12/05/171914)
+- [新しい Amplify は Streaming Response 可能なのか？](https://zenn.dev/ototrip/articles/tech-new-amplify-1)
+- [Amplify Gen 3のホスティングの仕組みと確かめ方：アダプター・ルートの評価順・エミュレーター](https://zenn.dev/genda_jp/articles/eac0d53ac1a681)
+- [Amplify Gen 3の公開当日に出したPRのアプローチ：実アプリとAWSで裏付ける修正と回帰の確認](https://zenn.dev/genda_jp/articles/f0f045efdc3557)
 
 ## Amplify Gen 2
 - [AWS Amplify の次世代フルスタック開発体験の紹介](https://aws.amazon.com/jp/blogs/news/introducing-amplify-gen2)
